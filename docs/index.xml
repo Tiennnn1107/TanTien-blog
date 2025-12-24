@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Blog Lập Trình Của Trần Tấn Tiến</title>
+    <link>https://github.com/Tiennnn1107/TanTien-blog/</link>
+    <description>Recent content on Blog Lập Trình Của Trần Tấn Tiến</description>
+    <generator>Hugo -- 0.153.2</generator>
+    <language>vi-vn</language>
+    <lastBuildDate>Wed, 24 Dec 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://github.com/Tiennnn1107/TanTien-blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Giới thiệu</title>
+      <link>https://github.com/Tiennnn1107/TanTien-blog/about/</link>
+      <pubDate>Wed, 24 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>https://github.com/Tiennnn1107/TanTien-blog/about/</guid>
+      <description>&lt;h2 id=&#34;-xin-chào-mình-là-trần-tấn-tiến&#34;&gt;👋 Xin chào, mình là &lt;strong&gt;Trần Tấn Tiến&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;&lt;img alt=&#34;Avatar&#34; loading=&#34;lazy&#34; src=&#34;images/avatar.jpg&#34;&gt;&lt;/p&gt;
+&lt;p&gt;🎓 &lt;strong&gt;Sinh viên năm 3&lt;/strong&gt; – Ngành &lt;strong&gt;Kỹ sư phần mềm&lt;/strong&gt;&lt;br&gt;
+🏫 Trường: &lt;strong&gt;(Tên trường của bạn)&lt;/strong&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;-kỹ-năng&#34;&gt;💻 Kỹ năng&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Java Core&lt;/strong&gt;: OOP, Collection, Exception&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Java Networking&lt;/strong&gt;: Socket, Client – Server&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;JavaScript&lt;/strong&gt;: Cơ bản, xử lý DOM&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Git &amp;amp; GitHub&lt;/strong&gt;: Quản lý source code&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;-mục-tiêu-nghề-nghiệp&#34;&gt;🎯 Mục tiêu nghề nghiệp&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Trở thành &lt;strong&gt;Network Engineer&lt;/strong&gt; hoặc &lt;strong&gt;Fullstack Developer&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Nắm vững Java Backend (Spring Boot)&lt;/li&gt;
+&lt;li&gt;Làm việc trong môi trường chuyên nghiệp, học hỏi công nghệ mới&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;-liên-hệ&#34;&gt;📫 Liên hệ&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;GitHub: &lt;a href=&#34;https://github.com/Tiennnn1107&#34;&gt;https://github.com/Tiennnn1107&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Email: (email của bạn)&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Giới thiệu Java Core</title>
+      <link>https://github.com/Tiennnn1107/TanTien-blog/posts/java-core/</link>
+      <pubDate>Wed, 24 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>https://github.com/Tiennnn1107/TanTien-blog/posts/java-core/</guid>
+      <description>&lt;h2 id=&#34;-java-core-là-gì&#34;&gt;📌 Java Core là gì?&lt;/h2&gt;
+&lt;p&gt;Java Core là nền tảng của ngôn ngữ Java, bao gồm:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;OOP&lt;/li&gt;
+&lt;li&gt;Collection&lt;/li&gt;
+&lt;li&gt;Exception Handling&lt;/li&gt;
+&lt;li&gt;Multithreading&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;-ví-dụ-hello-world&#34;&gt;🔹 Ví dụ Hello World&lt;/h2&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-java&#34; data-lang=&#34;java&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;kd&#34;&gt;public&lt;/span&gt;&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;&lt;span class=&#34;kd&#34;&gt;class&lt;/span&gt; &lt;span class=&#34;nc&#34;&gt;Main&lt;/span&gt;&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;&lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;&lt;span class=&#34;w&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;w&#34;&gt;    &lt;/span&gt;&lt;span class=&#34;kd&#34;&gt;public&lt;/span&gt;&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;&lt;span class=&#34;kd&#34;&gt;static&lt;/span&gt;&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;&lt;span class=&#34;kt&#34;&gt;void&lt;/span&gt;&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;&lt;span class=&#34;nf&#34;&gt;main&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;n&#34;&gt;String&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;[]&lt;/span&gt;&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;&lt;span class=&#34;n&#34;&gt;args&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;)&lt;/span&gt;&lt;span class=&#34;w&#34;&gt; &lt;/span&gt;&lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;&lt;span class=&#34;w&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;w&#34;&gt;        &lt;/span&gt;&lt;span class=&#34;n&#34;&gt;System&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;na&#34;&gt;out&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;na&#34;&gt;println&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;Hello Java Core&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;);&lt;/span&gt;&lt;span class=&#34;w&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;w&#34;&gt;    &lt;/span&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;&lt;span class=&#34;w&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;}&lt;/span&gt;&lt;span class=&#34;w&#34;&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+    </item>
+  </channel>
+</rss>

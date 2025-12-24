@@ -1,0 +1,48 @@
+baseURL = "https://github.com/Tiennnn1107/TanTien-blog"
+languageCode = "vi-vn"
+title = "Blog Lập Trình Của Trần Tấn Tiến"
+theme = "PaperMod"
+
+# Dùng thư mục docs để deploy GitHub Pages
+publishDir = "docs"
+
+# Quan trọng: tránh lỗi URL khi host trên GitHub
+relativeURLs = true
+canonifyURLs = true
+
+# Số bài mỗi trang (Hugo mới)
+[pagination]
+  pagerSize = 10
+
+# Bật Markdown mở rộng
+[markup]
+  [markup.highlight]
+    noClasses = false
+
+# Cấu hình PaperMod
+[params]
+  env = "production"
+  description = "Blog học tập và chia sẻ kiến thức lập trình"
+  author = "Trần Tấn Tiến"
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+
+# Menu trên thanh điều hướng
+[menu]
+  [[menu.main]]
+    name = "Trang Chủ"
+    url = "/"
+    weight = 1
+
+  [[menu.main]]
+    name = "Bài Viết"
+    url = "/posts/"
+    weight = 2
+
+  [[menu.main]]
+    name = "Profile"
+    url = "/about/"
+    weight = 3
