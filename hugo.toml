@@ -1,48 +1,65 @@
-baseURL = "https://github.com/Tiennnn1107/TanTien-blog"
-languageCode = "vi-vn"
-title = "Blog Lập Trình Của Trần Tấn Tiến"
+baseURL = "https://tiennnn1107.github.io/TanTien-blog/"
+languageCode = "vi"
+title = "Blog lập trình của Trần Tấn Tiến"
 theme = "PaperMod"
 
-# Dùng thư mục docs để deploy GitHub Pages
+# Build ra thư mục docs (dùng cho GitHub Pages)
 publishDir = "docs"
 
-# Quan trọng: tránh lỗi URL khi host trên GitHub
-relativeURLs = true
-canonifyURLs = true
-
-# Số bài mỗi trang (Hugo mới)
 [pagination]
-  pagerSize = 10
+  pagerSize = 5
 
-# Bật Markdown mở rộng
-[markup]
-  [markup.highlight]
-    noClasses = false
-
-# Cấu hình PaperMod
 [params]
   env = "production"
   description = "Blog học tập và chia sẻ kiến thức lập trình"
   author = "Trần Tấn Tiến"
+  defaultTheme = "light"
+
   ShowReadingTime = true
   ShowShareButtons = true
   ShowPostNavLinks = true
-  ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
+  ShowBreadCrumbs = true
 
-# Menu trên thanh điều hướng
+  ShowToc = true
+  TocOpen = true
+
+  [params.profileMode]
+    enabled = true
+    title = "Trần Tấn Tiến"
+    subtitle = "Java Backend • Networking • Fullstack"
+    imageUrl = "images/avatar.jpg"
+    imageWidth = 150
+    imageHeight = 150
+
+    [[params.profileMode.buttons]]
+      name = "Bài viết"
+      url = "/posts/"
+
+    [[params.profileMode.buttons]]
+      name = "Giới thiệu"
+      url = "/about/"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/Tiennnn1107"
+
+  [[params.socialIcons]]
+    name = "email"
+    url = "mailto:your-email@gmail.com"
+
 [menu]
   [[menu.main]]
-    name = "Trang Chủ"
+    name = "Trang chủ"
     url = "/"
     weight = 1
 
   [[menu.main]]
-    name = "Bài Viết"
+    name = "Bài viết"
     url = "/posts/"
     weight = 2
 
   [[menu.main]]
-    name = "Profile"
+    name = "Giới thiệu"
     url = "/about/"
     weight = 3
