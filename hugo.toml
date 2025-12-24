@@ -28,7 +28,7 @@ publishDir = "docs"
     enabled = true
     title = "Trần Tấn Tiến"
     subtitle = "Java Backend • Networking • Fullstack"
-    imageUrl = "images/avatar.jpg"
+    imageUrl = "images/avata.jpg"
     imageWidth = 150
     imageHeight = 150
 
