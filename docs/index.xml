@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Blog lập trình của Trần Tấn Tiến</title>
-    <link>https://tiennnn1107.github.io/TanTien-blog/</link>
+    <link>http://localhost:1313/TanTien-blog/</link>
     <description>Recent content on Blog lập trình của Trần Tấn Tiến</description>
     <generator>Hugo -- 0.153.2</generator>
     <language>vi</language>
     <lastBuildDate>Wed, 24 Dec 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://tiennnn1107.github.io/TanTien-blog/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/TanTien-blog/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Giới thiệu</title>
-      <link>https://tiennnn1107.github.io/TanTien-blog/about/</link>
+      <link>http://localhost:1313/TanTien-blog/about/</link>
       <pubDate>Wed, 24 Dec 2025 00:00:00 +0000</pubDate>
-      <guid>https://tiennnn1107.github.io/TanTien-blog/about/</guid>
+      <guid>http://localhost:1313/TanTien-blog/about/</guid>
       <description>&lt;h2 id=&#34;-xin-chào-mình-là-trần-tấn-tiến&#34;&gt;👋 Xin chào, mình là &lt;strong&gt;Trần Tấn Tiến&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;img alt=&#34;Avatar&#34; loading=&#34;lazy&#34; src=&#34;images/avatar.jpg&#34;&gt;&lt;/p&gt;
 &lt;p&gt;🎓 &lt;strong&gt;Sinh viên năm 3&lt;/strong&gt; – Ngành &lt;strong&gt;Kỹ sư phần mềm&lt;/strong&gt;&lt;br&gt;
@@ -41,9 +41,9 @@
     </item>
     <item>
       <title>Giới thiệu Java Core</title>
-      <link>https://tiennnn1107.github.io/TanTien-blog/posts/java-core/</link>
+      <link>http://localhost:1313/TanTien-blog/posts/java-core/</link>
       <pubDate>Wed, 24 Dec 2025 00:00:00 +0000</pubDate>
-      <guid>https://tiennnn1107.github.io/TanTien-blog/posts/java-core/</guid>
+      <guid>http://localhost:1313/TanTien-blog/posts/java-core/</guid>
       <description>&lt;h2 id=&#34;-java-core-là-gì&#34;&gt;📌 Java Core là gì?&lt;/h2&gt;
 &lt;p&gt;Java Core là nền tảng của ngôn ngữ Java, bao gồm:&lt;/p&gt;
 &lt;ul&gt;

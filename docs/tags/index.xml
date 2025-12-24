@@ -2,24 +2,24 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Tags on Blog lập trình của Trần Tấn Tiến</title>
-    <link>https://tiennnn1107.github.io/TanTien-blog/tags/</link>
+    <link>http://localhost:1313/TanTien-blog/tags/</link>
     <description>Recent content in Tags on Blog lập trình của Trần Tấn Tiến</description>
     <generator>Hugo -- 0.153.2</generator>
     <language>vi</language>
     <lastBuildDate>Wed, 24 Dec 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://tiennnn1107.github.io/TanTien-blog/tags/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/TanTien-blog/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Backend</title>
-      <link>https://tiennnn1107.github.io/TanTien-blog/tags/backend/</link>
+      <link>http://localhost:1313/TanTien-blog/tags/backend/</link>
       <pubDate>Wed, 24 Dec 2025 00:00:00 +0000</pubDate>
-      <guid>https://tiennnn1107.github.io/TanTien-blog/tags/backend/</guid>
+      <guid>http://localhost:1313/TanTien-blog/tags/backend/</guid>
       <description></description>
     </item>
     <item>
       <title>Java</title>
-      <link>https://tiennnn1107.github.io/TanTien-blog/tags/java/</link>
+      <link>http://localhost:1313/TanTien-blog/tags/java/</link>
       <pubDate>Wed, 24 Dec 2025 00:00:00 +0000</pubDate>
-      <guid>https://tiennnn1107.github.io/TanTien-blog/tags/java/</guid>
+      <guid>http://localhost:1313/TanTien-blog/tags/java/</guid>
       <description></description>
     </item>
   </channel>
